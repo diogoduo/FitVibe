@@ -110,7 +110,7 @@ quem usa Android instala um APK do FitVibe, gerado de graça pelo EAS Build:
 - `eas.json`, perfil `apk`: distribuição interna, canal `production`, ambiente `production` (as
   `EXPO_PUBLIC_*` do EAS) e `buildType: apk`. No `app.json`, `android.package =
 com.diogoduo.fitvibe` e `android.runtimeVersion.policy = appVersion` (o runtime do APK é a
-  `version`, hoje `1.1.0` = SDK 58; o iPhone usa `exposdk:58.0.0` no Expo Go).
+  `version`, hoje `1.2.0` = SDK 58; o iPhone usa `exposdk:58.0.0` no Expo Go).
 - **Gerar**: `npx eas-cli@latest build --platform android --profile apk`. A chave de assinatura
   fica no EAS (gerada no primeiro build). O EAS apaga o arquivo em 90 dias, então o APK vai para
   uma release do GitHub com o nome `FitVibe.apk`: a página de convite baixa de
@@ -122,3 +122,6 @@ com.diogoduo.fitvibe` e `android.runtimeVersion.policy = appVersion` (o runtime 
   partes nativas, e o app quebra. O APK antigo fica no último update da versão dele.
 - **SDK 57 → 58 (out/2026)**: `version` 1.0.0 → 1.1.0. O APK 1.0.0 (release v1.0.0) continua
   funcionando, parado na última versão do SDK 57; o novo vai na release v1.1.0.
+- **Pacotes do SDK 58 (dez/2026)**: `version` 1.1.0 → 1.2.0, porque o React Native (0.88.2) e vários
+  módulos nativos do Expo mudaram. O APK 1.1.0 continua funcionando, parado na última versão
+  publicada para ele; o novo vai na release v1.2.0.

@@ -3,7 +3,7 @@
     "name": "FitVibe",
     "slug": "duo-gym-diet",
     "owner": "duodiogos-team",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "platforms": ["ios", "android"],
     "runtimeVersion": {
       "policy": "sdkVersion"
